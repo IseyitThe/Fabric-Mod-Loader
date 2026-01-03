@@ -1,0 +1,24 @@
+{
+    "schemaVersion": 1,
+    "id": "fabric-mod-loader",
+    "version": "${version}",
+    "name": "Fabric Mod Loader",
+    "description": "Loads fabric mods remotely",
+    "authors": [
+        "Seyit"
+    ],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "preLaunch": [
+            "me.seyit.loader.LaunchEntrypoint"
+        ]
+    },
+    "mixins": [
+        "loader.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": "*",
+        "minecraft": "1.21.4"
+    }
+}
